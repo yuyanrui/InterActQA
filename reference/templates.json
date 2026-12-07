@@ -1,0 +1,302 @@
+[
+  {
+    "template_id": "D01",
+    "level": "Description",
+    "question": "What is [human]'s posture?"
+  },
+  {
+    "template_id": "D02",
+    "level": "Description",
+    "question": "Which person has the posture of [PostureType]?"
+  },
+  {
+    "template_id": "D03",
+    "level": "Description",
+    "question": "How many people are exhibiting the posture of [PostureType]?"
+  },
+  {
+    "template_id": "D04",
+    "level": "Description",
+    "question": "In which region of the image is the person with a [PostureType] posture located?"
+  },
+  {
+    "template_id": "D05",
+    "level": "Description",
+    "question": "What is [human]'s gesture?"
+  },
+  {
+    "template_id": "D06",
+    "level": "Description",
+    "question": "Which person has the gesture of [GestureType]?"
+  },
+  {
+    "template_id": "D07",
+    "level": "Description",
+    "question": "How many people are exhibiting the gesture of [GestureType]?"
+  },
+  {
+    "template_id": "D08",
+    "level": "Description",
+    "question": "In which region of the image is the person with a [GestureType] gesture located?"
+  },
+  {
+    "template_id": "D09",
+    "level": "Description",
+    "question": "What is [human]'s facial expression?"
+  },
+  {
+    "template_id": "D10",
+    "level": "Description",
+    "question": "Which person has the facial expression of [ExpressionType]?"
+  },
+  {
+    "template_id": "D11",
+    "level": "Description",
+    "question": "How many people are exhibiting the facial expression of [ExpressionType]?"
+  },
+  {
+    "template_id": "D12",
+    "level": "Description",
+    "question": "In which region of the image is the person with a [ExpressionType] facial expression located?"
+  },
+  {
+    "template_id": "D13",
+    "level": "Description",
+    "question": "What is the gaze behavior of [human]?"
+  },
+  {
+    "template_id": "D14",
+    "level": "Description",
+    "question": "What is the gaze behavior between [human1] and [human2]?"
+  },
+  {
+    "template_id": "D15",
+    "level": "Description",
+    "question": "Which people are exhibiting the [GazeType] behavior?"
+  },
+  {
+    "template_id": "D16",
+    "level": "Description",
+    "question": "Which pair of people is exhibiting the [GazeType] behavior?"
+  },
+  {
+    "template_id": "D17",
+    "level": "Description",
+    "question": "How many people are exhibiting the [GazeType] behavior?"
+  },
+  {
+    "template_id": "D18",
+    "level": "Description",
+    "question": "In which region of the image are the people with the [GazeType] behavior located?"
+  },
+  {
+    "template_id": "D19",
+    "level": "Description",
+    "question": "What is the touch behavior of [human]?"
+  },
+  {
+    "template_id": "D20",
+    "level": "Description",
+    "question": "What is the touch behavior between [human1] and [human2]?"
+  },
+  {
+    "template_id": "D21",
+    "level": "Description",
+    "question": "Which people are exhibiting the [TouchType] behavior?"
+  },
+  {
+    "template_id": "D22",
+    "level": "Description",
+    "question": "Which pair of people is exhibiting the [TouchType] behavior?"
+  },
+  {
+    "template_id": "D23",
+    "level": "Description",
+    "question": "How many pairs of people are exhibiting the [TouchType] behavior?"
+  },
+  {
+    "template_id": "D24",
+    "level": "Description",
+    "question": "In which region of the image are the people with the [TouchType] behavior located?"
+  },
+  {
+    "template_id": "D25",
+    "level": "Description",
+    "question": "What action is [human] performing on [object]?"
+  },
+  {
+    "template_id": "D26",
+    "level": "Description",
+    "question": "Which object is [human] interacting with?"
+  },
+  {
+    "template_id": "D27",
+    "level": "Description",
+    "question": "Which person is performing the action of [ActionType] on [object]?"
+  },
+  {
+    "template_id": "D28",
+    "level": "Description",
+    "question": "What intermediate object is used by [human] to act on [object]?"
+  },
+  {
+    "template_id": "D29",
+    "level": "Description",
+    "question": "How many people are performing the [ActionType] action on [object]?"
+  },
+  {
+    "template_id": "D30",
+    "level": "Description",
+    "question": "In which region of the image is the person performing the [ActionType] action on [object] located?"
+  },
+  {
+    "template_id": "D31",
+    "level": "Description",
+    "question": "What tool-based action is [human] performing?"
+  },
+  {
+    "template_id": "D32",
+    "level": "Description",
+    "question": "Which person is performing the [ToolActionType]?"
+  },
+  {
+    "template_id": "D33",
+    "level": "Description",
+    "question": "How many people are performing the [ToolActionType]?"
+  },
+  {
+    "template_id": "D34",
+    "level": "Description",
+    "question": "In which region of the image is the person performing the [ToolActionType]?"
+  },
+  {
+    "template_id": "D35",
+    "level": "Description",
+    "question": "What ingestive action is [human] performing?"
+  },
+  {
+    "template_id": "D36",
+    "level": "Description",
+    "question": "Which person is performing the [IngestiveActionType]?"
+  },
+  {
+    "template_id": "D37",
+    "level": "Description",
+    "question": "How many people are performing the [IngestiveActionType]?"
+  },
+  {
+    "template_id": "D38",
+    "level": "Description",
+    "question": "In which region of the image is the person performing the [IngestiveActionType] located?"
+  },
+  {
+    "template_id": "D39",
+    "level": "Description",
+    "question": "What recreation activity is [human] performing?"
+  },
+  {
+    "template_id": "D40",
+    "level": "Description",
+    "question": "Which person is performing the [RecreationType]?"
+  },
+  {
+    "template_id": "D41",
+    "level": "Description",
+    "question": "How many people are performing the [RecreationType]?"
+  },
+  {
+    "template_id": "D42",
+    "level": "Description",
+    "question": "In which region of the image is the person carrying out the [RecreationType] activity located?"
+  },
+  {
+    "template_id": "E01",
+    "level": "Explanation",
+    "question": "What does the posture of [human] imply?"
+  },
+  {
+    "template_id": "E02",
+    "level": "Explanation",
+    "question": "What does the gesture of [human] imply?"
+  },
+  {
+    "template_id": "E03",
+    "level": "Explanation",
+    "question": "What does the facial expression of [human] imply?"
+  },
+  {
+    "template_id": "E04",
+    "level": "Explanation",
+    "question": "What does the touch behavior of [human] imply?"
+  },
+  {
+    "template_id": "E05",
+    "level": "Explanation",
+    "question": "What does the gaze behavior of [human] imply?"
+  },
+  {
+    "template_id": "E06",
+    "level": "Explanation",
+    "question": "What does the action of [human] on [object] imply?"
+  },
+  {
+    "template_id": "E07",
+    "level": "Explanation",
+    "question": "What emotion does the [interaction] suggest?"
+  },
+  {
+    "template_id": "E08",
+    "level": "Explanation",
+    "question": "What is the relationship between [human1] and [human2] based on their interaction cues?"
+  },
+  {
+    "template_id": "E09",
+    "level": "Explanation",
+    "question": "What do the interaction cues between [human1] and [human2] imply about their cooperative or competitive relationship?"
+  },
+  {
+    "template_id": "P01",
+    "level": "Prediction",
+    "question": "What will [human] pay attention to next?"
+  },
+  {
+    "template_id": "P02",
+    "level": "Prediction",
+    "question": "What tool is [human] likely to switch to?"
+  },
+  {
+    "template_id": "P03",
+    "level": "Prediction",
+    "question": "What is the next object [human] will likely use?"
+  },
+  {
+    "template_id": "P04",
+    "level": "Prediction",
+    "question": "What interaction is [human] likely to initiate next?"
+  },
+  {
+    "template_id": "P05",
+    "level": "Prediction",
+    "question": "What is the next operation [human] will likely perform on [object]?"
+  },
+  {
+    "template_id": "P06",
+    "level": "Prediction",
+    "question": "What is the next step [human] is likely to take in their ongoing activity?"
+  },
+  {
+    "template_id": "P07",
+    "level": "Prediction",
+    "question": "What change in posture is [human] likely to make next, and which interaction cues suggest this?"
+  },
+  {
+    "template_id": "P08",
+    "level": "Prediction",
+    "question": "What gesture is [human] likely to produce next, and which interaction cues suggest this?"
+  },
+  {
+    "template_id": "P09",
+    "level": "Prediction",
+    "question": "What emotional reaction is [human] likely to show next, given the interaction cues, and which cues indicate this prediction?"
+  }
+]

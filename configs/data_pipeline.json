@@ -1,0 +1,80 @@
+{
+  "run_id": "interactqa-data-pipeline",
+  "models": {
+    "initial_isg": {
+      "provider": "openai_compatible",
+      "model": "OpenGVLab/ASMv2",
+      "base_url": "http://127.0.0.1:8000/v1",
+      "api_key_env": null
+    },
+    "caption": {
+      "provider": "openai",
+      "model": "gpt-4o",
+      "base_url": "https://api.openai.com/v1",
+      "api_key_env": "OPENAI_API_KEY"
+    },
+    "fusion": {
+      "provider": "openai",
+      "model": "gpt-4o",
+      "base_url": "https://api.openai.com/v1",
+      "api_key_env": "OPENAI_API_KEY"
+    },
+    "qa_generation": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-4-5",
+      "base_url": "https://api.anthropic.com/v1",
+      "api_key_env": "ANTHROPIC_API_KEY",
+      "anthropic_version": "2023-06-01"
+    },
+    "qa_verification": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-4-5",
+      "base_url": "https://api.anthropic.com/v1",
+      "api_key_env": "ANTHROPIC_API_KEY",
+      "anthropic_version": "2023-06-01"
+    },
+    "cot_generation": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-4-5",
+      "base_url": "https://api.anthropic.com/v1",
+      "api_key_env": "ANTHROPIC_API_KEY",
+      "anthropic_version": "2023-06-01"
+    }
+  },
+  "data_root": "data/images",
+  "output_root": "runs/data_pipeline",
+  "seed": 42,
+  "taxonomy": "reference/taxonomy.json",
+  "templates": "reference/templates.json",
+  "bbox_format": "xyxy_original_pixels",
+  "confidence_threshold_exclusive": 0.6,
+  "options_count": 4,
+  "distractor_pool_scope": [
+    "split",
+    "template_id"
+  ],
+  "reasoning_annotation_split": "train",
+  "human_review": {
+    "round1_pool": 6,
+    "round1_votes": 3,
+    "minimum_approvals": 2,
+    "round2_pool": 3,
+    "round2_reviews_per_qa": 1,
+    "audit_fraction_per_split": 0.1,
+    "audit_annotators": 3
+  },
+  "model_bbox_format": "xyxy_normalized_0_1000",
+  "alignment": {
+    "checkpoint": "sentence-transformers/all-mpnet-base-v2",
+    "pooling": "mean + L2 normalize",
+    "tau": 0.2,
+    "delta": 0.75
+  },
+  "visual_input": {
+    "max_long_side": 1536,
+    "retry_long_side_on_http_400": 1024,
+    "output_boxes": "convert normalized 0-1000 coordinates to original pixels",
+    "original_content_hash_preserved": true
+  },
+  "local_files_only": false
+}
